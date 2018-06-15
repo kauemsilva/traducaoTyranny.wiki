@@ -1,1 +1,1 @@
-Welcome to the traducaoTyranny wiki!
+Escolha opção ao lado ->
